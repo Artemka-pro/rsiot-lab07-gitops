@@ -38,7 +38,7 @@ spec:
       containers:
         - name: rules
           # The first successful CI run replaces bootstrap with its commit SHA.
-          image: ghcr.io/artemka-pro/rules:bootstrap
+          image: ghcr.io/artemka-pro/rules:52d252d183c6ded9abe548ed16783a828ada99d3
           imagePullPolicy: IfNotPresent
           securityContext:
             allowPrivilegeEscalation: false
