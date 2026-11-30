@@ -8,7 +8,7 @@ from fastapi import FastAPI
 from pydantic import BaseModel, Field, StringConstraints
 
 
-RELEASE = "rules-v1"
+RELEASE = "rules-v2"
 REVISION = os.getenv("APP_REVISION", "local")
 TEMPERATURE_THRESHOLD = 30.0
 app = FastAPI(title="SmartHome Rules")
